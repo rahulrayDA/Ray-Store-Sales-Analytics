@@ -1,8 +1,6 @@
-# Ray-Store-Sales-Analytics
 # 📊 Ray Store Annual Report 2022 – Excel Sales Dashboard
 
-
-![Ray Store Annual Report 2022](link-to-your-uploaded-image.png)
+![Ray Store Annual Report 2022](https://github.com/rahulrayDA/Ray-Store-Sales-Analytics/blob/main/Ray%20Store%20Sales%20Analytics.png?raw=true)
 
 An interactive **Microsoft Excel** dashboard built to analyze **Ray Store's** 2022 annual sales performance, customer demographics, order fulfillment, and channel distribution.
 
